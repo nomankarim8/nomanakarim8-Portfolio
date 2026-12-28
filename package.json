@@ -1,0 +1,35 @@
+{
+  "name": "nomanakarim8-portfolio",
+  "version": "1.0.0",
+  "description": "![logo](https://github.com/nomankarim8/nomankarim8/blob/main/image.png?raw=true)\r # NOMAN KARIM Portfolio Website",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nomankarim8/nomanakarim8-Portfolio.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/nomankarim8/nomanakarim8-Portfolio/issues"
+  },
+  "homepage": "https://github.com/nomankarim8/nomanakarim8-Portfolio#readme",
+  "dependencies": {
+    "framer-motion": "^15.0.3",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}
