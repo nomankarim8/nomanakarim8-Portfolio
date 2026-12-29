@@ -4,25 +4,92 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Noman Karim — Resume</title>
+  <meta name="description" content="ATS-friendly resume for Noman Karim, developer and CSE undergraduate.">
+  <meta name="theme-color" content="#f7f8fa">
   <style>
-    :root{font-family:Inter,Arial,sans-serif;color:#151922}*{box-sizing:border-box}body{margin:0;background:#eef1f4}.toolbar{position:fixed;top:16px;right:16px}.toolbar button{border:0;border-radius:8px;background:#11151d;color:#fff;padding:11px 14px;cursor:pointer}.resume{width:min(210mm,calc(100% - 32px));min-height:297mm;margin:24px auto;padding:18mm;background:#fff;box-shadow:0 8px 30px rgba(0,0,0,.12)}header{border-bottom:2px solid #55bdaa;padding-bottom:12px}h1{font-size:28pt;margin:0}header p{margin:6px 0 0;color:#586173}section{margin-top:18px}h2{font-size:12pt;text-transform:uppercase;letter-spacing:.12em;color:#267f70;margin:0 0 8px}p,li{font-size:10.5pt;line-height:1.55}ul{margin:6px 0;padding-left:18px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.project{margin-bottom:10px}.project strong{display:block}.meta{color:#586173;font-size:9.5pt}@media print{body{background:#fff}.toolbar{display:none}.resume{width:210mm;min-height:297mm;margin:0;box-shadow:none;padding:15mm}}@page{size:A4;margin:0}
+    :root{font-family:Arial,Helvetica,sans-serif;color:#151922}*{box-sizing:border-box}body{margin:0;background:#eef1f4;color:#151922}.toolbar{position:fixed;z-index:10;top:16px;right:16px;display:flex;gap:8px}.toolbar a,.toolbar button{height:42px;border:1px solid #d6dae1;border-radius:8px;background:#fff;color:#151922;text-decoration:none;display:inline-flex;align-items:center;padding:0 13px;font-size:13px;font-weight:700;cursor:pointer}.toolbar a.primary{background:#087f75;border-color:#087f75;color:#fff}.resume{width:min(210mm,calc(100% - 32px));min-height:297mm;margin:24px auto;padding:13mm 15mm;background:#fff;box-shadow:0 8px 30px rgba(21,25,34,.12)}header{display:flex;justify-content:space-between;gap:20px;border-bottom:2px solid #087f75;padding-bottom:10px}h1{font-size:28pt;line-height:1;margin:0 0 7px}header p{margin:3px 0;font-size:9.5pt}.title{font-size:11pt;font-weight:700;color:#087f75}.links{text-align:right}.links a{color:#285c66;text-decoration:none}section{margin-top:11px}h2{font-size:10.5pt;line-height:1;margin:0 0 7px;text-transform:uppercase;letter-spacing:.11em;color:#087f75}p,li{font-size:9.3pt;line-height:1.38}p{margin:0}.summary{max-width:180mm}.skills{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px}.skills p{font-size:8.8pt}.skills strong{color:#252b36}.project{margin-bottom:7px}.project-head{display:flex;justify-content:space-between;gap:12px}.project-head strong{font-size:9.7pt}.meta{font-size:8.2pt;color:#667085}.project ul{margin:2px 0 0;padding-left:15px}.project li{margin:1px 0}.education{display:flex;justify-content:space-between}.education strong{font-size:9.7pt}.education span{font-size:8.8pt;color:#667085}a{overflow-wrap:anywhere}@media print{body{background:#fff}.toolbar{display:none}.resume{width:210mm;min-height:297mm;margin:0;box-shadow:none;padding:13mm 15mm}.project,.skills,section{break-inside:avoid}}@page{size:A4;margin:0}@media(max-width:720px){body{background:#fff}.toolbar{position:static;padding:10px;justify-content:flex-end}.toolbar a,.toolbar button{height:38px;font-size:12px}.resume{width:100%;min-height:auto;margin:0;padding:22px 18px;box-shadow:none}.resume header{display:block}.links{text-align:left;margin-top:7px}.skills{grid-template-columns:1fr}.project-head{display:block}}
   </style>
 </head>
 <body>
-  <div class="toolbar"><button onclick="window.print()">Print / Save as PDF</button></div>
-  <article class="resume">
-    <header><h1>Noman Karim</h1><p>Developer · AI/ML Enthusiast · CSE Undergraduate</p><p>karimnoman97@gmail.com · Bangladesh · github.com/nomankarim8 · nomankarim8.github.io/nomanakarim8-Portfolio/</p></header>
-    <section><h2>Professional Summary</h2><p>Computer Science and Engineering undergraduate at City University, Bangladesh, focused on software development, modern web technologies, Python, artificial intelligence, machine learning, computer vision, and automation.</p></section>
-    <section><h2>Education</h2><p><strong>B.Sc. in Computer Science and Engineering</strong><br>City University, Bangladesh · Status: In Progress</p></section>
-    <section class="grid"><div><h2>Programming</h2><ul><li>Python</li><li>JavaScript</li><li>TypeScript</li></ul></div><div><h2>Development</h2><ul><li>React · HTML5 · CSS3 · Tailwind CSS</li><li>FastAPI · PHP · REST APIs</li><li>MySQL · SQL · Git · GitHub · VS Code · Figma</li></ul></div></section>
-    <section><h2>AI / Machine Learning</h2><p>NumPy · Pandas · Scikit-learn · Machine Learning · Computer Vision</p></section>
-    <section><h2>Academic Projects</h2>
-      <div class="project"><strong>Project NIPA</strong><span class="meta"> React · TypeScript · Express · Gemini · Firebase</span><p>A voice-first, multimodal assistant implemented with voice/text conversation, visual and document input, memory, habits, journal, timers, and optional Google Workspace integrations.</p></div>
-      <div class="project"><strong>NILA — AI Voice Assistant</strong><span class="meta"> Python · OpenAI · SpeechRecognition</span><p>A conversational voice assistant with speech input, text-to-speech, web commands, and text fallback.</p></div>
-      <div class="project"><strong>Python Programming, Data Visualization and ML Laboratory</strong><span class="meta"> Python · NumPy · Pandas · Scikit-learn</span><p>University laboratory repository with 12 experiments, notebooks, execution logs, plots, and source code.</p></div>
-      <div class="project"><strong>Ncover — Academic Cover Page Generator</strong><span class="meta"> React · TypeScript · Tailwind CSS · jsPDF</span><p>A responsive A4 cover-page generator with live preview and PDF export.</p></div>
+  <div class="toolbar" aria-label="Resume actions">
+    <a class="primary" href="./resume/Noman_Karim_Resume.pdf" download>Download PDF</a>
+    <a href="./resume/Noman_Karim_Resume.pdf" target="_blank" rel="noreferrer">View PDF</a>
+    <button type="button" onclick="window.print()">Print Resume</button>
+  </div>
+  <article class="resume" aria-label="Noman Karim resume">
+    <header>
+      <div>
+        <h1>Noman Karim</h1>
+        <p class="title">Developer | AI/ML Enthusiast | CSE Undergraduate</p>
+      </div>
+      <div class="links">
+        <p><a href="mailto:karimnoman97@gmail.com">karimnoman97@gmail.com</a></p>
+        <p>Bangladesh</p>
+        <p><a href="https://github.com/nomankarim8">github.com/nomankarim8</a></p>
+        <p><a href="https://nomankarim8.github.io/nomanakarim8-Portfolio/">Portfolio</a></p>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p class="summary">Computer Science and Engineering undergraduate at City University, Bangladesh, with hands-on project experience in software development, Python, machine learning, and modern web technologies. Interested in developing practical software solutions and intelligent applications while strengthening engineering and problem-solving skills.</p>
     </section>
-    <section><h2>Technical Interests</h2><p>Software engineering · full-stack development · artificial intelligence · machine learning · computer vision · Python development · automation · modern web technologies</p></section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="education">
+        <div><strong>Bachelor of Science in Computer Science and Engineering</strong><p>City University, Bangladesh</p></div>
+        <span>Status: In Progress</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills">
+        <p><strong>Programming:</strong> Python, JavaScript, TypeScript</p>
+        <p><strong>Frontend:</strong> HTML5, CSS3, React, Tailwind CSS</p>
+        <p><strong>Backend:</strong> FastAPI, PHP, REST API Development</p>
+        <p><strong>AI / ML:</strong> NumPy, Pandas, Scikit-learn, Machine Learning, Computer Vision</p>
+        <p><strong>Database:</strong> MySQL, SQL</p>
+        <p><strong>Tools:</strong> Git, GitHub, VS Code, Figma, Arduino</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Selected Projects</h2>
+      <div class="project">
+        <div class="project-head"><strong>Project NIPA</strong><span class="meta">React | TypeScript | Express | Gemini | Firebase</span></div>
+        <ul>
+          <li>Built a voice-first multimodal assistant with text and microphone input, streamed responses, visual and document uploads, and browser speech fallback.</li>
+          <li>Implemented personal memory, conversation history, habit and journal records, timers, and optional Google Workspace actions.</li>
+        </ul>
+      </div>
+      <div class="project">
+        <div class="project-head"><strong>Smart Parking with ALPR - In Development</strong><span class="meta">Python | FastAPI | React | TypeScript | MySQL | OpenCV</span></div>
+        <ul>
+          <li>Developed a full-stack parking operations interface for vehicles, slot allocation, entry and exit workflows, payments, and parking history.</li>
+          <li>Integrated a camera/OCR workflow for confidence-aware plate review; physical cameras, trained models, hardware, and production integrations remain configuration-dependent.</li>
+        </ul>
+      </div>
+      <div class="project">
+        <div class="project-head"><strong>Python, Data Visualization and Machine Learning Laboratory</strong><span class="meta">Python | NumPy | Pandas | Matplotlib | Seaborn | Scikit-learn</span></div>
+        <ul>
+          <li>Completed 12 laboratory experiments using standalone Python scripts, Jupyter notebooks, execution logs, and generated plots.</li>
+          <li>Documented NumPy, Pandas, visualization, data preprocessing, and machine-learning workflows with reproducible source code.</li>
+        </ul>
+      </div>
+      <div class="project">
+        <div class="project-head"><strong>Ncover - Academic Cover Page Generator</strong><span class="meta">React | TypeScript | Tailwind CSS | html2canvas | jsPDF</span></div>
+        <ul>
+          <li>Developed a responsive A4 cover-page generator with live previews, academic details, optional logo upload, and PDF export.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Professional Links</h2>
+      <p><a href="https://github.com/nomankarim8/Project-NIPA">Project NIPA</a> | <a href="https://github.com/nomankarim8/smart-parking">Smart Parking</a> | <a href="https://github.com/nomankarim8/Insurance-Claim-Fraud-Detection">ML Laboratory</a> | <a href="https://github.com/nomankarim8/ncover">Ncover</a></p>
+    </section>
   </article>
 </body>
 </html>
