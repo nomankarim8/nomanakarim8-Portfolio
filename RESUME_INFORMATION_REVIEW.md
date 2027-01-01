@@ -11,10 +11,13 @@
 | GitHub profile: https://github.com/nomankarim8 | Public GitHub profile and repository links |
 | Portfolio URL | Existing GitHub Pages configuration |
 | Project NIPA | Public repository README and source structure |
-| NILA | Public repository README |
+| NILA — AI Voice Assistant | Public repository README |
 | Ncover | Public repository README and live GitHub Pages deployment |
 | Smart Parking with ALPR | Public repository README and live deployment |
 | Python, NumPy, Pandas, Scikit-learn laboratory project | Public repository README, source, notebooks, and execution logs |
+| Git, GitHub, VS Code, HTML5, CSS3, JavaScript, TypeScript, React, Tailwind CSS | Existing portfolio and public project implementations |
+| FastAPI, Express, REST APIs, MySQL, SQL | Public project source and repository structure |
+| NumPy, Pandas, Scikit-learn, Machine Learning, Computer Vision | Public repository implementations and laboratory notebooks |
 
 ## Intentionally excluded
 

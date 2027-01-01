@@ -38,13 +38,13 @@ const projects: Project[] = [
     github: 'https://github.com/nomankarim8/Project-NILA', image: 'images/project1.jpg', accent: 'violet'
   },
   {
-    name: 'ClaimGuard AI', category: 'Machine Learning',
-    description: 'Python, data visualization, and machine learning laboratory work.',
-    details: 'A repository containing 12 machine-learning and Python experiments, notebooks, execution logs, plots, and an editable laboratory report. It documents NumPy, Pandas, Matplotlib, Seaborn, and Scikit-learn work.',
-    problem: 'Organize and document practical Python, data analysis, visualization, and machine-learning laboratory work.',
-    solution: 'A collection of notebooks and experiments with execution logs, plots, and an editable laboratory report.',
+    name: 'Python ML Laboratory', category: 'Machine Learning',
+    description: 'A documented collection of Python, data, visualization, and machine-learning experiments.',
+    details: 'A repository containing laboratory notebooks, standalone Python scripts, execution logs, plots, and an editable report. It documents NumPy, Pandas, Matplotlib, Seaborn, and Scikit-learn work.',
+    problem: 'Organize and document practical Python, data analysis, visualization, and machine-learning coursework.',
+    solution: 'A reproducible collection of notebooks and experiments with execution records and visual outputs.',
     implementation: 'The repository covers NumPy, Pandas, Matplotlib, Seaborn, and Scikit-learn experiments.',
-    challenge: 'The repository represents laboratory experiments rather than a deployed fraud-detection product.',
+    challenge: 'The repository represents laboratory work rather than a deployed fraud-detection product.',
     technologies: ['Python', 'NumPy', 'Pandas', 'Scikit-learn'], status: 'Completed',
     github: 'https://github.com/nomankarim8/Insurance-Claim-Fraud-Detection', accent: 'cyan'
   },
@@ -76,10 +76,10 @@ const projects: Project[] = [
 const skills = [
   { title: 'Programming', items: ['Python', 'JavaScript', 'TypeScript'] },
   { title: 'Frontend', items: ['HTML5', 'CSS3', 'React', 'Tailwind CSS'] },
-  { title: 'Backend', items: ['FastAPI', 'PHP', 'REST APIs'] },
+  { title: 'Backend', items: ['FastAPI', 'Express', 'REST APIs'] },
   { title: 'AI / ML', items: ['NumPy', 'Pandas', 'Scikit-learn', 'Machine Learning', 'Computer Vision'] },
   { title: 'Database', items: ['MySQL', 'SQL'] },
-  { title: 'Tools', items: ['Git', 'GitHub', 'VS Code', 'Figma', 'Arduino'] },
+  { title: 'Tools', items: ['Git', 'GitHub', 'VS Code'] },
 ]
 
 const base = '/nomanakarim8-Portfolio/'
@@ -170,8 +170,8 @@ function InteractiveTerminal() {
       help: ['Available commands:', '  whoami  about  skills  projects  github  resume  contact  clear'],
       whoami: ['Noman Karim — CSE undergraduate, software developer, and AI/ML enthusiast.'],
       about: ['City University, Bangladesh — B.Sc. in CSE (In Progress)', 'Interests: software engineering, AI/ML, computer vision, modern web development, Python, and automation.'],
-      skills: ['Python · JavaScript · TypeScript · React · Tailwind CSS', 'FastAPI · PHP · REST APIs · MySQL · Git · Figma'],
-      projects: ['Project NIPA · NILA · ClaimGuard AI · Ncover · Smart ALPR Parking'],
+      skills: ['Python · JavaScript · TypeScript · React · Tailwind CSS', 'FastAPI · Express · REST APIs · MySQL · Git'],
+      projects: ['Project NIPA · NILA · Python ML Laboratory · Ncover · Smart ALPR Parking'],
       github: ['Opening github.com/nomankarim8'],
       resume: ['Opening the print-ready resume'],
       contact: ['Email: karimnoman97@gmail.com', 'GitHub: github.com/nomankarim8'],
@@ -607,7 +607,7 @@ function ResumePreview() {
       <div className="resume-preview">
         <div className="resume-copy">
           <p className="eyebrow">RESUME / CV</p>
-          <h2>A clear snapshot of my <em>work and learning.</em></h2>
+          <h2>A technical dossier of <em>work and learning.</em></h2>
           <p>{resume.summary}</p>
           <div className="resume-actions">
             <a className="btn primary" href={`${base}resume.html`} target="_blank" rel="noreferrer">Open resume <ArrowUpRight size={17} /></a>
@@ -616,11 +616,11 @@ function ResumePreview() {
           </div>
         </div>
         <div className="resume-document" aria-label="Resume preview">
-          <div className="resume-head"><div><strong>NOMAN KARIM</strong><span>Developer · AI/ML · CSE</span></div><b>NK</b></div>
+          <div className="resume-head"><div><strong>NOMAN KARIM</strong><span>Software Developer · AI/ML Enthusiast</span></div><b>01</b></div>
           <div className="resume-rule" />
           <div className="resume-line wide" /><div className="resume-line" />
-          <div className="resume-cols"><div><h4>EDUCATION</h4><i /><i /></div><div><h4>SKILLS</h4><i /><i /><i /></div></div>
-          <h4>ACADEMIC PROJECTS</h4><div className="resume-project"><i /><i /><i /></div><div className="resume-project"><i /><i /></div>
+          <div className="resume-cols"><div><h4>01 / SUMMARY</h4><i /><i /></div><div><h4>02 / EXPERTISE</h4><i /><i /><i /></div></div>
+          <h4>03 / SELECTED PROJECTS</h4><div className="resume-project"><i /><i /><i /></div><div className="resume-project"><i /><i /></div>
         </div>
       </div>
     </section>

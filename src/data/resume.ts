@@ -1,12 +1,13 @@
 export const resume = {
   name: 'Noman Karim',
-  title: 'Developer | AI/ML Enthusiast | CSE Undergraduate',
+  title: 'Software Developer | AI/ML Enthusiast',
+  subtitle: 'Computer Science and Engineering Undergraduate',
   email: 'karimnoman97@gmail.com',
   location: 'Bangladesh',
   github: 'https://github.com/nomankarim8',
   portfolio: 'https://nomankarim8.github.io/nomanakarim8-Portfolio/',
   summary:
-    'Computer Science and Engineering undergraduate at City University, Bangladesh, with hands-on project experience in software development, Python, machine learning, and modern web technologies. Interested in developing practical software solutions and intelligent applications while strengthening engineering and problem-solving skills.',
+    'Computer Science and Engineering undergraduate at City University, Bangladesh, developing practical software applications across web development, Python, machine learning, and computer vision. Experienced in building complete project workflows, from responsive interfaces and backend services to data analysis and voice-enabled interactions.',
   education: {
     degree: 'Bachelor of Science in Computer Science and Engineering',
     institution: 'City University, Bangladesh',
@@ -15,10 +16,11 @@ export const resume = {
   skills: {
     programming: ['Python', 'JavaScript', 'TypeScript'],
     frontend: ['HTML5', 'CSS3', 'React', 'Tailwind CSS'],
-    backend: ['FastAPI', 'PHP', 'REST API Development'],
+    backend: ['FastAPI', 'Express', 'REST API Development'],
     ai: ['NumPy', 'Pandas', 'Scikit-learn', 'Machine Learning', 'Computer Vision'],
     database: ['MySQL', 'SQL'],
-    tools: ['Git', 'GitHub', 'VS Code', 'Figma', 'Arduino'],
+    tools: ['Git', 'GitHub', 'VS Code'],
+    platforms: ['Firebase', 'Gemini API'],
   },
   projects: [
     {
@@ -26,8 +28,8 @@ export const resume = {
       technologies: 'React, TypeScript, Express, Gemini, Firebase',
       status: 'Implemented',
       bullets: [
-        'Built a voice-first multimodal assistant with text and microphone input, streamed responses, visual and document uploads, and browser speech fallback.',
-        'Implemented personal memory, conversation history, habit and journal records, timers, and optional Google Workspace actions.',
+        'Built a voice-first multimodal assistant supporting text and microphone input, streamed responses, and image or document uploads.',
+        'Implemented personal memory, conversation history, habit and journal records, timers, and optional Google Workspace integrations.',
       ],
       github: 'https://github.com/nomankarim8/Project-NIPA',
     },
@@ -36,21 +38,21 @@ export const resume = {
       technologies: 'Python, FastAPI, React, TypeScript, MySQL, OpenCV',
       status: 'In Development',
       bullets: [
-        'Developed a full-stack parking operations interface covering vehicles, slot allocation, entry and exit workflows, payments, and parking history.',
-        'Integrated a camera/OCR workflow for confidence-aware plate review; real camera, hardware, trained-model, and production integrations remain configuration-dependent.',
+        'Developed vehicle, slot, entry, exit, payment, and parking-history workflows in a full-stack parking operations interface.',
+        'Built camera-assisted OCR review with confidence-aware plate handling; physical-camera and trained-model deployment remains configuration-dependent.',
       ],
       github: 'https://github.com/nomankarim8/smart-parking',
       live: 'https://nomankarim8.github.io/smart-parking/',
     },
     {
-      name: 'Python, Data Visualization and Machine Learning Laboratory',
-      technologies: 'Python, NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn',
-      status: 'Completed',
+      name: 'NILA — AI Voice Assistant',
+      technologies: 'Python, Speech Recognition, Text-to-Speech, OpenAI',
+      status: 'Implemented',
       bullets: [
-        'Completed 12 laboratory experiments using standalone Python scripts, Jupyter notebooks, captured execution logs, and generated plots.',
-        'Documented NumPy, Pandas, visualization, data preprocessing, and machine-learning workflows with reproducible source code.',
+        'Built a Python voice assistant with microphone input, speech recognition, synthesized responses, and text-based fallback.',
+        'Added voice commands for common web destinations and optional OpenAI-powered conversational responses.',
       ],
-      github: 'https://github.com/nomankarim8/Insurance-Claim-Fraud-Detection',
+      github: 'https://github.com/nomankarim8/Project-NILA',
     },
     {
       name: 'Ncover — Academic Cover Page Generator',
