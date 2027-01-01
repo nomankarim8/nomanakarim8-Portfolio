@@ -98,7 +98,10 @@ Resume content is centralized in `src/data/resume.ts`. The public PDF is a one-p
 
 ## Customization
 
-- Update profile content and project data in `src/App.tsx`.
+- Update verified identity and skills in `src/data/careerProfile.ts`.
+- Update resume-specific data in `src/data/resume.ts`.
+- Update technical journal drafts in `src/data/journal.ts`.
+- Update project cards and case studies in `src/App.tsx`.
 - Update the visual system and responsive rules in `src/styles.css`.
 - Replace or add portfolio assets in `public/images/`.
 - Update browser metadata in `index.html`.

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#090B10"/>
+  <rect x="62" y="62" width="1076" height="506" rx="24" fill="#111722" stroke="#202A37"/>
+  <rect x="62" y="62" width="16" height="506" fill="#57E6CD"/>
+  <g fill="#57E6CD"><circle cx="102" cy="102" r="5"/><circle cx="120" cy="102" r="5"/><circle cx="138" cy="102" r="5"/></g>
+  <text x="112" y="238" fill="#F5F7FA" font-family="Arial, sans-serif" font-size="84" font-weight="800">NOMAN KARIM</text>
+  <text x="112" y="302" fill="#57E6CD" font-family="Courier New, monospace" font-size="28">SOFTWARE DEVELOPER / AI + ML</text>
+  <text x="112" y="410" fill="#A1AAB8" font-family="Arial, sans-serif" font-size="34">Building Intelligent Digital Experiences.</text>
+  <rect x="982" y="112" width="96" height="96" rx="22" fill="#202A37" stroke="#57E6CD"/>
+  <text x="1030" y="174" fill="#57E6CD" font-family="Arial, sans-serif" font-size="38" font-weight="800" text-anchor="middle">NK</text>
+</svg>

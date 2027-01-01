@@ -282,6 +282,24 @@ function CommandPalette({ theme, toggleTheme }: { theme: 'dark' | 'light'; toggl
     { group: 'Information', label: 'About Noman', shortcut: 'I', action: () => goTo('about') },
     { group: 'Information', label: 'Technical Skills', shortcut: 'K', action: () => goTo('skills') },
     { group: 'Information', label: 'Project Information', shortcut: 'J', action: () => goTo('projects') },
+    ...projects.map(project => ({
+      group: 'Information',
+      label: `Project: ${project.name}`,
+      shortcut: 'P',
+      action: () => goTo('projects'),
+    })),
+    ...skills.flatMap(skill => skill.items.map(item => ({
+      group: 'Information',
+      label: `Skill: ${item}`,
+      shortcut: 'S',
+      action: () => goTo('skills'),
+    }))),
+    ...journalEntries.map(entry => ({
+      group: 'Information',
+      label: `Journal: ${entry.title}`,
+      shortcut: 'J',
+      action: () => goTo('journal'),
+    })),
   ]
   const filtered = commands.filter(command =>
     `${command.group} ${command.label}`.toLowerCase().includes(query.trim().toLowerCase()))
@@ -628,6 +646,21 @@ function NowBuilding() {
 }
 
 function Journal() {
+  const [selected, setSelected] = useState<(typeof journalEntries)[number] | null>(null)
+
+  useEffect(() => {
+    if (!selected) return
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setSelected(null)
+    }
+    document.body.style.overflow = 'hidden'
+    window.addEventListener('keydown', closeOnEscape)
+    return () => {
+      document.body.style.overflow = ''
+      window.removeEventListener('keydown', closeOnEscape)
+    }
+  }, [selected])
+
   return (
     <section id="journal" className="section journal-section">
       <div className="section-heading">
@@ -639,10 +672,26 @@ function Journal() {
             <div className="journal-meta"><span>{entry.category}</span><span>{entry.status}</span></div>
             <h3>{entry.title}</h3>
             <p>{entry.introduction}</p>
-            <div className="journal-footer"><span>{entry.readingTime}</span><button type="button" onClick={() => document.getElementById('journal')?.scrollIntoView({ behavior: 'smooth' })}>Draft preview <ChevronRight size={15} /></button></div>
+            <div className="journal-footer"><span>{entry.readingTime}</span><button type="button" onClick={() => setSelected(entry)}>Read draft <ChevronRight size={15} /></button></div>
           </motion.article>
         ))}
       </div>
+      <AnimatePresence>
+        {selected && (
+          <motion.div className="modal-backdrop" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={() => setSelected(null)}>
+            <motion.article className="modal journal-modal" role="dialog" aria-modal="true" aria-labelledby="journal-title" initial={{ opacity: 0, y: 18, scale: .98 }} animate={{ opacity: 1, y: 0, scale: 1 }} onClick={event => event.stopPropagation()}>
+              <button className="modal-close" onClick={() => setSelected(null)} aria-label="Close journal entry"><X /></button>
+              <p className="project-category">{selected.category} / Draft</p>
+              <h2 id="journal-title">{selected.title}</h2>
+              <p className="journal-introduction">{selected.introduction}</p>
+              <div className="journal-article">
+                {selected.content.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
+              </div>
+              <div className="journal-footer"><span>{selected.readingTime}</span><span>Related: {selected.relatedProject}</span></div>
+            </motion.article>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </section>
   )
 }
@@ -760,6 +809,9 @@ export default function App() {
         )}
       </AnimatePresence>
       <div className="scroll-progress" aria-hidden="true"><span style={{ width: `${progress}%` }} /></div>
+      <button className={`back-to-top ${progress > 18 ? 'visible' : ''}`} type="button" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} aria-label="Back to top">
+        <ArrowDown size={18} style={{ transform: 'rotate(180deg)' }} />
+      </button>
       <CommandPalette theme={theme} toggleTheme={toggle} />
       <Navbar theme={theme} toggle={toggle} />
       <main>
