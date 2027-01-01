@@ -85,7 +85,14 @@ The ATS-friendly resume is available at:
 
 - Web: `resume.html`
 - PDF: `public/resume/Noman_Karim_Resume.pdf`
+- DOCX: `public/resume/Noman_Karim_Resume.docx`
+- Visual resume PDF: `public/resume/Noman_Karim_Visual_Resume.pdf`
+- Extended CV PDF: `public/resume/Noman_Karim_Extended_CV.pdf`
+- Extended CV: `extended-cv.html`
 - Verification record: `RESUME_INFORMATION_REVIEW.md`
+- Recruiter review: `RESUME_RECRUITER_REVIEW.md`
+- ATS validation: `ATS_VALIDATION_REPORT.md`
+- Change history: `RESUME_CHANGELOG.md`
 
 Resume content is centralized in `src/data/resume.ts`. The public PDF is a one-page, text-selectable browser-generated document. Open `resume.html` to download or view the PDF, or use the print button for browser printing.
 

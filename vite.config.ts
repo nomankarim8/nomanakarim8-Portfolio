@@ -10,6 +10,7 @@ export default defineConfig({
       name: 'copy-resume-page',
       closeBundle() {
         copyFileSync(resolve('resume.html'), resolve('dist/resume.html'))
+        copyFileSync(resolve('extended-cv.html'), resolve('dist/extended-cv.html'))
       },
     },
   ],

@@ -6,6 +6,8 @@ import {
   Send, Sun, Terminal as TerminalIcon, X, GitFork, Search, Command, ArrowRight, Info, Layers
 } from 'lucide-react'
 import { resume } from './data/resume'
+import { careerProfile } from './data/careerProfile'
+import { journalEntries } from './data/journal'
 
 type Project = {
   name: string; category: string; description: string; details: string;
@@ -74,12 +76,12 @@ const projects: Project[] = [
 ]
 
 const skills = [
-  { title: 'Programming', items: ['Python', 'JavaScript', 'TypeScript'] },
-  { title: 'Frontend', items: ['HTML5', 'CSS3', 'React', 'Tailwind CSS'] },
-  { title: 'Backend', items: ['FastAPI', 'Express', 'REST APIs'] },
-  { title: 'AI / ML', items: ['NumPy', 'Pandas', 'Scikit-learn', 'Machine Learning', 'Computer Vision'] },
-  { title: 'Database', items: ['MySQL', 'SQL'] },
-  { title: 'Tools', items: ['Git', 'GitHub', 'VS Code'] },
+  { title: 'Programming', items: [...careerProfile.skills.programming] },
+  { title: 'Frontend', items: [...careerProfile.skills.frontend] },
+  { title: 'Backend', items: [...careerProfile.skills.backend] },
+  { title: 'AI / ML', items: [...careerProfile.skills.ai] },
+  { title: 'Database', items: [...careerProfile.skills.database] },
+  { title: 'Tools', items: [...careerProfile.skills.tools] },
 ]
 
 const base = '/nomanakarim8-Portfolio/'
@@ -112,7 +114,7 @@ function Navbar({ theme, toggle }: { theme: 'dark' | 'light'; toggle: () => void
   useEffect(() => {
     const onScroll = () => {
       setScrolled(window.scrollY > 24)
-      const ids = ['home', 'about', 'projects', 'skills', 'journey', 'github', 'resume', 'contact']
+      const ids = ['home', 'about', 'projects', 'skills', 'journey', 'github', 'now-building', 'journal', 'resume', 'contact']
       let current = 'home'
       ids.forEach(id => {
         const el = document.getElementById(id)
@@ -126,7 +128,7 @@ function Navbar({ theme, toggle }: { theme: 'dark' | 'light'; toggle: () => void
 
   const links = [
     ['home', 'Home'], ['about', 'About'], ['projects', 'Projects'], ['skills', 'Skills'],
-    ['journey', 'Journey'], ['github', 'GitHub'], ['resume', 'Resume'], ['contact', 'Contact'],
+    ['journey', 'Journey'], ['github', 'GitHub'], ['now-building', 'Now'], ['journal', 'Journal'], ['resume', 'Resume'], ['contact', 'Contact'],
   ]
 
   return (
@@ -167,13 +169,15 @@ function InteractiveTerminal() {
     if (command === 'clear') { setLines([]); return }
 
     const responses: Record<string, string[]> = {
-      help: ['Available commands:', '  whoami  about  skills  projects  github  resume  contact  clear'],
+      help: ['Available commands:', '  whoami  about  skills  projects  github  now  journal  resume  contact  clear'],
       whoami: ['Noman Karim — CSE undergraduate, software developer, and AI/ML enthusiast.'],
       about: ['City University, Bangladesh — B.Sc. in CSE (In Progress)', 'Interests: software engineering, AI/ML, computer vision, modern web development, Python, and automation.'],
       skills: ['Python · JavaScript · TypeScript · React · Tailwind CSS', 'FastAPI · Express · REST APIs · MySQL · Git'],
       projects: ['Project NIPA · NILA · Python ML Laboratory · Ncover · Smart ALPR Parking'],
       github: ['Opening github.com/nomankarim8'],
       resume: ['Opening the print-ready resume'],
+      now: ['Now building: Smart Parking with ALPR — status: In Development'],
+      journal: ['Two reviewed technical drafts are available in the Journal section.'],
       contact: ['Email: karimnoman97@gmail.com', 'GitHub: github.com/nomankarim8'],
     }
     if (command === 'github') window.open('https://github.com/nomankarim8', '_blank', 'noopener,noreferrer')
@@ -268,6 +272,8 @@ function CommandPalette({ theme, toggleTheme }: { theme: 'dark' | 'light'; toggl
     { group: 'Navigation', label: 'Go to Projects', shortcut: 'P', action: () => goTo('projects') },
     { group: 'Navigation', label: 'Go to Skills', shortcut: 'S', action: () => goTo('skills') },
     { group: 'Navigation', label: 'Go to GitHub', shortcut: 'G', action: () => goTo('github') },
+    { group: 'Navigation', label: 'Go to Now Building', shortcut: 'N', action: () => goTo('now-building') },
+    { group: 'Navigation', label: 'Go to Journal', shortcut: 'J', action: () => goTo('journal') },
     { group: 'Navigation', label: 'Go to Contact', shortcut: 'C', action: () => goTo('contact') },
     { group: 'Actions', label: 'Open Resume', shortcut: 'R', action: () => window.open(`${base}resume.html`, '_blank', 'noopener,noreferrer') },
     { group: 'Actions', label: 'Change Theme', shortcut: 'T', action: () => toggleTheme() },
@@ -546,7 +552,7 @@ function About() {
       <div className="about-grid">
         <motion.div className="about-card main" initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
           <span className="card-index">01</span>
-          <p>I am a Computer Science and Engineering undergraduate at <strong>City University, Bangladesh</strong>, interested in turning ideas into useful, modern digital experiences.</p>
+          <p>I am a Computer Science and Engineering undergraduate at <strong>{careerProfile.education.institution}</strong>, interested in turning ideas into useful, modern digital experiences.</p>
         </motion.div>
         <motion.div className="about-card" whileInView={{ opacity: 1, y: 0 }} initial={{ opacity: 0, y: 18 }} viewport={{ once: true }}>
           <Code2 /><h3>Development philosophy</h3><p>Build thoughtfully, understand the problem, and keep interfaces clear, reliable, and accessible.</p>
@@ -601,6 +607,46 @@ function Journey() {
   )
 }
 
+function NowBuilding() {
+  return (
+    <section id="now-building" className="section now-building-section">
+      <div className="section-heading">
+        <div><p className="eyebrow">NOW BUILDING</p><h2>Current <em>focus</em></h2></div>
+      </div>
+      <motion.article className="now-building-card" initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
+        <div className="now-status"><span /> IN DEVELOPMENT</div>
+        <div className="now-content">
+          <p className="project-category">Computer Vision / Full-Stack</p>
+          <h3>Smart AI-Based Vehicle Parking with ALPR</h3>
+          <p>Developing the parking operations workflow and camera-assisted OCR review while keeping hardware, trained weights, and production integrations explicitly configuration-dependent.</p>
+          <div className="tags"><span>Python</span><span>FastAPI</span><span>React</span><span>TypeScript</span><span>MySQL</span><span>OpenCV</span></div>
+        </div>
+        <a className="btn secondary" href="https://github.com/nomankarim8/smart-parking" target="_blank" rel="noreferrer">View repository <ArrowUpRight size={16} /></a>
+      </motion.article>
+    </section>
+  )
+}
+
+function Journal() {
+  return (
+    <section id="journal" className="section journal-section">
+      <div className="section-heading">
+        <div><p className="eyebrow">NOTES FROM THE BUILD PROCESS</p><h2>Technical <em>journal</em></h2></div>
+      </div>
+      <div className="journal-grid">
+        {journalEntries.map((entry, index) => (
+          <motion.article className="journal-card" key={entry.title} initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} transition={{ delay: index * .05 }} viewport={{ once: true }}>
+            <div className="journal-meta"><span>{entry.category}</span><span>{entry.status}</span></div>
+            <h3>{entry.title}</h3>
+            <p>{entry.introduction}</p>
+            <div className="journal-footer"><span>{entry.readingTime}</span><button type="button" onClick={() => document.getElementById('journal')?.scrollIntoView({ behavior: 'smooth' })}>Draft preview <ChevronRight size={15} /></button></div>
+          </motion.article>
+        ))}
+      </div>
+    </section>
+  )
+}
+
 function ResumePreview() {
   return (
     <section id="resume" className="section resume-section">
@@ -612,6 +658,9 @@ function ResumePreview() {
           <div className="resume-actions">
             <a className="btn primary" href={`${base}resume.html`} target="_blank" rel="noreferrer">Open resume <ArrowUpRight size={17} /></a>
             <a className="btn secondary" href={`${base}resume/Noman_Karim_Resume.pdf`} download><Download size={17} /> Download PDF</a>
+            <a className="btn secondary" href={`${base}resume/Noman_Karim_Resume.docx`} download><Download size={17} /> Download DOCX</a>
+            <a className="btn secondary" href={`${base}resume/Noman_Karim_Visual_Resume.pdf`} download><Download size={17} /> Visual Resume</a>
+            <a className="btn secondary" href={`${base}extended-cv.html`} target="_blank" rel="noreferrer">Extended CV <ArrowUpRight size={17} /></a>
             <button className="btn secondary" onClick={() => window.open(`${base}resume.html`, '_blank', 'noopener,noreferrer')}><Printer size={17} /> Print</button>
           </div>
         </div>
@@ -714,7 +763,7 @@ export default function App() {
       <CommandPalette theme={theme} toggleTheme={toggle} />
       <Navbar theme={theme} toggle={toggle} />
       <main>
-        <Hero /><About /><Projects /><Skills /><Journey /><GitHubDashboard /><ResumePreview /><Contact />
+        <Hero /><About /><Projects /><Skills /><Journey /><GitHubDashboard /><NowBuilding /><Journal /><ResumePreview /><Contact />
       </main>
       <Footer />
     </>

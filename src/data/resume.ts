@@ -1,25 +1,17 @@
+import { careerProfile } from './careerProfile'
+
 export const resume = {
-  name: 'Noman Karim',
-  title: 'Software Developer | AI/ML Enthusiast',
+  name: careerProfile.identity.name,
+  title: careerProfile.identity.title,
   subtitle: 'Computer Science and Engineering Undergraduate',
-  email: 'karimnoman97@gmail.com',
-  location: 'Bangladesh',
-  github: 'https://github.com/nomankarim8',
-  portfolio: 'https://nomankarim8.github.io/nomanakarim8-Portfolio/',
-  summary:
-    'Computer Science and Engineering undergraduate at City University, Bangladesh, developing practical software applications across web development, Python, machine learning, and computer vision. Experienced in building complete project workflows, from responsive interfaces and backend services to data analysis and voice-enabled interactions.',
-  education: {
-    degree: 'Bachelor of Science in Computer Science and Engineering',
-    institution: 'City University, Bangladesh',
-    status: 'In Progress',
-  },
+  email: careerProfile.contact.email,
+  location: careerProfile.identity.location,
+  github: careerProfile.contact.github,
+  portfolio: careerProfile.contact.portfolio,
+  summary: careerProfile.summary,
+  education: careerProfile.education,
   skills: {
-    programming: ['Python', 'JavaScript', 'TypeScript'],
-    frontend: ['HTML5', 'CSS3', 'React', 'Tailwind CSS'],
-    backend: ['FastAPI', 'Express', 'REST API Development'],
-    ai: ['NumPy', 'Pandas', 'Scikit-learn', 'Machine Learning', 'Computer Vision'],
-    database: ['MySQL', 'SQL'],
-    tools: ['Git', 'GitHub', 'VS Code'],
+    ...careerProfile.skills,
     platforms: ['Firebase', 'Gemini API'],
   },
   projects: [
